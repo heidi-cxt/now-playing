@@ -10,7 +10,7 @@ set -euo pipefail
 
 PREBUILT="${PREBUILT:-$HOME/Desktop/player.app}"
 DEST="${DEST:-/Applications/lyrics.app}"
-TARGET="arm64-apple-macos15.5"
+TARGET="arm64-apple-macos14.0"
 
 cd "$(dirname "$0")"
 SDK="$(xcrun --show-sdk-path)"
@@ -43,7 +43,7 @@ add CFBundleShortVersionString    -string 1.0
 add CFBundleVersion      -string 1
 add CFBundleDevelopmentRegion -string en
 add CFBundleIconName     -string AppIcon
-add LSMinimumSystemVersion -string 15.5
+add LSMinimumSystemVersion -string 14.0
 add NSMainStoryboardFile -string Main
 add NSPrincipalClass     -string NSApplication
 add NSHighResolutionCapable -bool YES

@@ -11,11 +11,20 @@ A small macOS app that shows what's playing in Spotify in a floating window, wit
 - **Menu bar icon.** Left-click shows or hides the window. Right-click opens a menu with playback controls, a lyrics toggle and a layout switch.
 - **Touch Bar controls** on Macs that have one.
 
+## Download
+
+1. Download `lyrics.dmg` from the [latest release](https://github.com/heidi-cxt/now-playing/releases/latest).
+2. Open it and drag **lyrics** into **Applications**.
+3. Open the app. The first time, macOS blocks it because the app isn't notarized by Apple: click **Done**, then go to **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to "lyrics". You only need to do this once per Mac.
+4. When the app asks to control Spotify, click **Allow**.
+
+Runs on Apple Silicon and Intel Macs.
+
 ## Requirements
 
-- macOS 15.5 or later
+- macOS 14 (Sonoma) or later
 - The Spotify desktop app
-- Xcode, to build from source
+- Xcode, only to build from source
 
 ## Building
 
@@ -26,7 +35,7 @@ From the command line:
 
 ```sh
 xcodebuild -project lyrics.xcodeproj -scheme lyrics -configuration Release \
-  -derivedDataPath build CODE_SIGN_IDENTITY=- build
+  -destination 'generic/platform=macOS' -derivedDataPath build CODE_SIGN_IDENTITY=- build
 ```
 
 The app is written to `build/Build/Products/Release/lyrics.app`.
