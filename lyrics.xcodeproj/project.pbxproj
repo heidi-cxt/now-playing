@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		FA699CAC2E49EC0200AF22F0 /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = FA699CAB2E49EC0200AF22F0 /* SwiftSoup */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,7 +68,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA699CAC2E49EC0200AF22F0 /* SwiftSoup in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -130,7 +128,6 @@
 			);
 			name = lyrics;
 			packageProductDependencies = (
-				FA699CAB2E49EC0200AF22F0 /* SwiftSoup */,
 			);
 			productName = lyrics;
 			productReference = FA1A30E02E44B46F0011999E /* lyrics.app */;
@@ -214,9 +211,6 @@
 			);
 			mainGroup = FA1A30D72E44B46F0011999E;
 			minimizedProjectReferenceProxies = 1;
-			packageReferences = (
-				FA699CAA2E49EC0200AF22F0 /* XCRemoteSwiftPackageReference "SwiftSoup" */,
-			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FA1A30E12E44B46F0011999E /* Products */;
 			projectDirPath = "";
@@ -574,24 +568,6 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		FA699CAA2E49EC0200AF22F0 /* XCRemoteSwiftPackageReference "SwiftSoup" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/scinfu/SwiftSoup.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.10.1;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		FA699CAB2E49EC0200AF22F0 /* SwiftSoup */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = FA699CAA2E49EC0200AF22F0 /* XCRemoteSwiftPackageReference "SwiftSoup" */;
-			productName = SwiftSoup;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FA1A30D82E44B46F0011999E /* Project object */;
 }

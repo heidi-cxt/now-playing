@@ -5,5 +5,5 @@ DerivedData/
 xcuserdata/
 .swiftpm/
 
-# Holds a Genius API token — keep it out of the repo
+# Never commit local secrets
 lyrics/Config.plist
