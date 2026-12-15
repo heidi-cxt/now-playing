@@ -1,0 +1,9 @@
+# Xcode / SPM
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Holds a Genius API token — keep it out of the repo
+lyrics/Config.plist

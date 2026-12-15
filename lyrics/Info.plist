@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppleScriptEnabled</key>
+	<true/>
+
+	<!-- Required for the Automation consent prompt. Without this key macOS never
+	     asks, and every Apple event to Spotify silently fails. -->
+	<key>NSAppleEventsUsageDescription</key>
+	<string>lyrics controls Spotify to show the track that is playing and to handle playback.</string>
+
+	<!-- App Transport Security settings -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>genius.com</key>
+			<dict>
+				<key>NSIncludesSubdomains</key><true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+				<key>NSExceptionRequiresForwardSecrecy</key><false/>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>
